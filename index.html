@@ -1,45 +1,31 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Componente Tarjeta</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>Componente Tarjeta</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet">
 
-  <!-- Bootstrap CSS -->
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  >
 
-  <!-- CSS propio -->
-  <link rel="stylesheet" href="css/tarjeta.css">
+<link rel="stylesheet" href="css/tarjeta.css">
 </head>
 <body>
 
   <main class="container my-5">
     <div class="row justify-content-center">
 
-      <!-- TARJETA -->
+      
       <div class="col-12 col-sm-6 col-md-4">
         <article class="product-card">
 
-          <img
-            src="img/producto.jpg"
-            alt="Producto ejemplo"
-            class="product-card__image"
-          >
+          <img src="img/producto.jpg" class="product-card__image">
 
           <div class="product-card__content">
-            <h2 class="product-card__title">Producto Nuevo</h2>
-            <p class="product-card__price">$999 MXN</p>
+            <h2 class="product-card__title">Nuestro controlador más veloz para la automatización</h2>
+            <p class="product-card__price">$70,946.60 MXN</p>
 
-            <button
-              class="product-card__button btn btn-primary"
-              data-bs-toggle="modal"
-              data-bs-target="#productModal"
-            >
-              Ver más
-            </button>
+            <button class="product-card__button btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal">Ver más</button>
           </div>
 
         </article>
@@ -48,23 +34,14 @@
     </div>
   </main>
 
-  <!-- MODAL -->
-  <div
-    class="modal fade"
-    id="productModal"
-    tabindex="-1"
-    aria-hidden="true"
-  >
+  
+  <div class="modal fade" id="productModal" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content">
 
         <div class="modal-header">
           <h5 class="modal-title">Producto Nuevo</h5>
-          <button
-            type="button"
-            class="btn-close"
-            data-bs-dismiss="modal"
-          ></button>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
         </div>
 
         <div class="modal-body">
@@ -75,23 +52,14 @@
         </div>
 
         <div class="modal-footer">
-          <button
-            type="button"
-            class="btn btn-secondary"
-            data-bs-dismiss="modal"
-          >
-            Cerrar
-          </button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
         </div>
 
       </div>
     </div>
   </div>
 
-  <!-- Bootstrap JS -->
-  <script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
-  </script>
-
+  
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
